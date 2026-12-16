@@ -10,9 +10,4 @@ venv/
 .DS_Store
 Thumbs.db
 data_raw/
-assets/
-data/
-figures/
 notebooks/
-reports/
-dashboard/financial_data.csv

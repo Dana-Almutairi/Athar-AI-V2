@@ -94,13 +94,26 @@ The tests cover data integrity, financial calculations, scenario logic, and reco
 
 ## Data Source
 
-- Dataset: Non-profit Tables — 2024 (Arabic/English)
-- Coverage: 11 nonprofit sectors
-- Currency: Saudi Riyal (SAR)
-- Reporting period: 2024
-- Awqaf are excluded from the financial tables used.
+## Data Source
 
-The original source workbook is excluded from the public repository pending verification of its provenance and redistribution permissions.
+- Publisher: General Authority for Statistics (GASTAT), Saudi Arabia.
+- Dataset: Non-profit Organizations Statistics 2024.
+- Source tables: Table 4 (Total Revenues) and Table 5 (Total Expenditures).
+- Coverage: 11 nonprofit sectors.
+- Currency: Saudi Riyal (SAR).
+
+Official publication:
+https://www.stats.gov.sa/documents/d/guest/npo-2024-ar-pdf
+
+Data reuse policy:
+https://www.stats.gov.sa/en/use-policy
+
+The original data was cleaned, processed, and analyzed using Python. Financial indicators, visualizations, and scenario simulations are independently derived by the project author.
+
+Athar AI V2 is an independent project and is not affiliated with or endorsed by GASTAT.
+
+The original Excel workbook is not redistributed in this repository.
+
 
 ## Responsible AI and Limitations
 
